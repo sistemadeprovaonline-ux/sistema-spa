@@ -1,0 +1,254 @@
+:root {
+  --idomed-deep-teal: #00504e;
+  --idomed-bright-cyan: #00e5da;
+  --idomed-light-cyan: #e0f5f4;
+  --idomed-red-alert: #ff3131;
+  --idomed-gray-text: #333333;
+  --idomed-gray-accent: #666666;
+  --idomed-bg: #f5f5f5;
+  --idomed-white: #ffffff;
+}
+
+body {
+  background-color: var(--theme-bg);
+  color: var(--theme-gray-text);
+  font-family: 'Inter', 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Evita barra de rolagem horizontal */
+}
+
+/* ========================================================= */
+/* CONTAINER PRINCIPAL (Ajustado para Tela Cheia)            */
+/* ========================================================= */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.idomed-nav {
+  background-color: var(--theme-deep-teal);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.idomed-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.idomed-logo-icon {
+  position: relative;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 3px solid var(--theme-bright-cyan);
+  background-color: var(--theme-deep-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--theme-bright-cyan);
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* ========================================================= */
+/* NOVA NAVBAR GLOBAL UNIFICADA                              */
+/* ========================================================= */
+.global-navbar {
+  background-color: #004543;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  border-bottom: 2px solid rgba(0, 223, 211, 0.2);
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  z-index: 100; 
+}
+
+.nav-brand-area {
+  flex: 1; 
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-logo-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #00dfd3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00dfd3;
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.nav-brand-text {
+  border-left: 1px solid #00dfd3;
+  padding-left: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* 🟢 CORREÇÃO APLICADA AQUI: Mudança de .global-nav-links para .nav-links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  justify-content: center; 
+  white-space: nowrap; 
+}
+
+.nav-links a {
+  color: #e2e8f0; /* Cor cinza bem claro para alto contraste */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links a:hover {
+  background-color: rgba(255, 255, 255, 0.15); /* Fundo translúcido elegante */
+  color: #ffffff; /* Fica 100% branco ao passar o mouse */
+}
+
+.nav-user-area {
+  flex: 1; 
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; 
+  gap: 15px;
+}
+
+.nav-user-details {
+  text-align: right;
+  line-height: 1.2;
+}
+
+.nav-user-email { font-size: 13px; font-weight: bold; }
+.nav-user-role { font-size: 11px; color: #00dfd3; text-transform: uppercase; letter-spacing: 1px; }
+
+.nav-user-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #00dfd3;
+  color: #004543;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.btn-logout {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-logout:hover { background-color: #dc2626; }
+
+/* ========================================================= */
+/* BLOQUEIO MOBILE UNIVERSAL IDOMED                          */
+/* ========================================================= */
+.bloqueio-mobile {
+  background-color: #0a2e2c;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  box-sizing: border-box;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+.bloqueio-content {
+  background-color: #add6d5;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  max-width: 400px;
+}
+
+.bloqueio-content .logo-circle {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 3px solid #004543;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #004543;
+  font-weight: 900;
+  font-size: 32px;
+  margin: 0 auto 20px;
+}
+
+.bloqueio-content h2 {
+  color: #004543;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.bloqueio-content p {
+  color: #1f2937;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.badge-desktop {
+  display: inline-block;
+  margin-top: 25px;
+  background-color: #004543;
+  color: #00dfd3;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+/* ========================================================= */
+/* FORÇAR TELA CHEIA (QUEBRAR LIMITES DO VITE)               */
+/* ========================================================= */
+#root {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.app-container {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding: 40px !important; /* Espaço nas laterais da tela inteira */
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}

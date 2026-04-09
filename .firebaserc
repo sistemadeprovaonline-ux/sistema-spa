@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "sistema-de-prova-online",
+    "firebase deploy --only functions": "sistema-de-prova-online"
+  },
+  "targets": {},
+  "etags": {}
+}
